@@ -22,8 +22,8 @@ Interactive visualization of M4.5+ earthquakes in and around India (2007–2026)
 
 ## 2. Medium Test
 
-Planned — will be added under `medium/`.
+Planned 
 
 ## 3. Hard Test
 
-Planned — will link to the `animint/animint2` fork branch and PR.
+Planned 
