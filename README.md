@@ -22,9 +22,17 @@ Error in animint2dir(x, x$out.dir, ...) :
 ```
 Fix: restart R and load only `library(animint2)`.
 
-## 2. Medium Test
+## 2. Medium Test — Moving Block (Solar Cycles)
 
-Planned
+Interactive `animint2` port of `animation::moving.block()` on R's built-in `sunspot.month` dataset (1749–2024.8), comparing **9, 11, and 13-year** sliding windows over 132 steps (every 24 months) with three linked plots: full series, inside-the-block zoom, and block-mean summary with clickable `geom_tallrect` step bands and length lines.
+
+- [Live Visualization](https://khushisgh01.github.io/moving-block-viz/)
+- [Source Code](https://github.com/Khushisgh01/moving-block-src)
+- [R Script](https://github.com/Khushisgh01/moving-block-src/blob/main/moving_block.R)
+- [Visualization Repo](https://github.com/Khushisgh01/moving-block-viz)
+- [Original Animation](https://yihui.org/animation/example/moving-block/)
+
+**Key details:** All 396 blocks pass built-in `stopifnot()` checks (length, bounds, step coverage, exact means and peaks). All lengths peak at **398.2**; mean ranges are **16.4–148.7** (9 yr), **24.1–135.4** (11 yr), and **29.4–145.9** (13 yr). Animated over `step` (800 ms) and deployed with `animint2pages()`.
 
 ## 3. Hard Test
 
