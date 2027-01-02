@@ -34,7 +34,19 @@ Interactive `animint2` port of `animation::moving.block()` on R's built-in `suns
 
 **Key details:** All 396 blocks pass built-in `stopifnot()` checks (length, bounds, step coverage, exact means and peaks). All lengths peak at **398.2**; mean ranges are **16.4–148.7** (9 yr), **24.1–135.4** (11 yr), and **29.4–145.9** (13 yr). Animated over `step` (800 ms) and deployed with `animint2pages()`.
 
-## 3. Hard Test — Moving Block Chunk Equivalence
+## 3. Medium-Hard Test — Animint2 Animation Gallery
+
+A reproducible R Markdown gallery organizing all 28 animation ports collected from the official Animint wiki across six categories, alongside a separate gallery of my own visualizations.
+
+- [Personal Gallery](https://khushisgh01.github.io/animint-gallery/)
+- [Animation Ports Gallery](https://khushisgh01.github.io/animint-gallery/ports.html)
+- [Gallery Source](https://github.com/Khushisgh01/animint-gallery/tree/gh-pages)
+
+**Key details:** Automated wiki extraction, contributor attribution, searchable and sortable entries, category filters, 11 available animation previews, and preservation of legacy entries with missing screenshots.
+
+**Validation:** All gallery completeness and integrity checks passed. Successfully integrated `animint2::update_gallery()` and deployed through GitHub Pages.
+
+## 4. Hard Test — Moving Block Chunk Equivalence
 
 A `testthat` renderer test using Chromote and `animint2HTML()`, inspired by my Medium Test, verifying rendering equivalence between chunked and unchunked layers.
 
