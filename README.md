@@ -34,6 +34,15 @@ Interactive `animint2` port of `animation::moving.block()` on R's built-in `suns
 
 **Key details:** All 396 blocks pass built-in `stopifnot()` checks (length, bounds, step coverage, exact means and peaks). All lengths peak at **398.2**; mean ranges are **16.4–148.7** (9 yr), **24.1–135.4** (11 yr), and **29.4–145.9** (13 yr). Animated over `step` (800 ms) and deployed with `animint2pages()`.
 
-## 3. Hard Test
+## 3. Hard Test — Moving Block Chunk Equivalence
 
-Planned
+A `testthat` renderer test using Chromote and `animint2HTML()`, inspired by my Medium Test, verifying rendering equivalence between chunked and unchunked layers.
+
+- [Live Visualization](https://khushisgh01.github.io/moving-block-hard-test-viz/)
+- [Test Source](https://github.com/Khushisgh01/animint2/blob/test-moving-block-chunk-equivalence/tests/testthat/test-renderer3-moving-block-chunks.R)
+- [Visualization Repo](https://github.com/Khushisgh01/moving-block-hard-test-viz)
+- Demo Video: Pending verification.
+
+**Coverage:** Chunk metadata, exact observation IDs, SVG coordinate equivalence, window expansion/contraction, state restoration, selector-order independence and asynchronous download synchronization.
+
+**Validation:** 69/69 assertions passed across five consecutive runs with zero warnings or skips. Two negative controls produced 6 and 4 expected failures, respectively. All 69 assertions passed after restoration. No production code modified.
