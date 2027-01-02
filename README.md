@@ -22,7 +22,7 @@ Error in animint2dir(x, x$out.dir, ...) :
 ```
 Fix: restart R and load only `library(animint2)`.
 
-## 2. Medium Test — Moving Block (Solar Cycles)
+## 2.1 Medium Test — Moving Block (Solar Cycles)
 
 Interactive `animint2` port of `animation::moving.block()` on R's built-in `sunspot.month` dataset (1749–2024.8), comparing **9, 11, and 13-year** sliding windows over 132 steps (every 24 months) with three linked plots: full series, inside-the-block zoom, and block-mean summary with clickable `geom_tallrect` step bands and length lines.
 
@@ -33,6 +33,19 @@ Interactive `animint2` port of `animation::moving.block()` on R's built-in `suns
 - [Original Animation](https://yihui.org/animation/example/moving-block/)
 
 **Key details:** All 396 blocks pass built-in `stopifnot()` checks (length, bounds, step coverage, exact means and peaks). All lengths peak at **398.2**; mean ranges are **16.4–148.7** (9 yr), **24.1–135.4** (11 yr), and **29.4–145.9** (13 yr). Animated over `step` (800 ms) and deployed with `animint2pages()`.
+
+### 2.2 Ecological Death Simulation
+
+Interactive port of `animation::ecol.death.sim()` exploring the stochastic evolution of two competing plant species on a **10 × 10 grid**. Each step randomly selects a plant for death and replaces it according to the remaining species proportions.
+
+- [Live Visualization](https://khushisgh01.github.io/ecol-death-sim-viz/)
+- [Source Code](https://github.com/Khushisgh01/ecol-death-sim-src)
+- [R Script](https://github.com/Khushisgh01/ecol-death-sim-src/blob/main/ecol_death_sim.R)
+- [Visualization Repo](https://github.com/Khushisgh01/ecol-death-sim-viz)
+
+**Key details:** 100 plants, two species initially containing 50 plants each, and 300 reproducible simulation steps using `set.seed(1)`. Includes a linked field visualization, population trajectories, clickable step selection and hover tooltips.
+
+**Validation:** Built-in `stopifnot()` checks verify population conservation, valid death-cell selection and species-count changes of at most one per step.
 
 ## 3. Medium-Hard Test — Animint2 Animation Gallery
 
